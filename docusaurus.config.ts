@@ -122,6 +122,10 @@ const config: Config = {
               label: 'GitHub',
               href: 'https://github.com/centy-io/centy-docs',
             },
+            {
+              label: 'moadim',
+              href: 'https://moadim.io/',
+            },
           ],
         },
       ],
